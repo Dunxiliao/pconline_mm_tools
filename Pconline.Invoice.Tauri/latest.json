@@ -1,10 +1,10 @@
 ﻿{
     "version":  "2.3.9",
-    "notes":  "Release 2.3.9",
-    "pub_date":  "2026-11-20T01:34:18Z",
+    "notes":  "调整商户配置加载方式，通过用户登录获取服务器配置",
+    "pub_date":  "2026-12-21T16:00:00Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHhtN3Jmenp3ZXlxR1ZzdzlvMnVRSng3Nk1nVENFbEprWVpHdVdNclNUdHVTMjhkSGs4ZVJJSGJDR1JxSGE1NWw0d2o1aktlajNyVmNKRFplTml1OFhUcnZncG54Smc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTM4NDU4CWZpbGU6cGNvbmxpbmVfdG9vbHNfMi4zLjlfeDY0X2VuLVVTLm1zaQpKZjFBMHdpNlZaYjhOVjNJTngwZDRKZWxMZ3pmMUpmKzcvNHFNUElRK0Q4RWZHcUZ0TElZaDgvTGRMTWNsek5qTzNzTVhOMWcwMldkUXdNeVI1azhBdz09Cg==",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRHhtN3Jmenp3ZTRaUXZyS1BCTkpHZ2xyampSZVpybVJsb29DSHpQREdTVnBEOUhCaHp6WC85Vjhnb1Nkdy95d3I3aDUwZ2s4UWluMmtxSGkrbWNDYktmSkQ2M0U5endnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODgxMzQyCWZpbGU6cGNvbmxpbmVfdG9vbHNfMi4zLjlfeDY0X2VuLVVTLm1zaQpVWFNlNTR1NEFFYXdlWEJETmkrVnNLNXRvUTBYM3ZXKzNOaU56eEloT2FnV2lYSzRFbEw4Z1RMMW5yZjVuVC9mWlVTWldoT0FIR1B2Y0t1YXFuTEtBZz09Cg==",
                                              "url":  "https://github.com/Dunxiliao/pconline_tools/releases/download/v2.3.9/pconline_tools_2.3.9_x64_en-US.msi"
                                          }
                   }
